@@ -6,6 +6,7 @@ This repository is the single source of truth for company-wide legal and privacy
 
 - **Legal Entity:** OudyWorks OÜ
 - **Trading Name:** OudyWorks
+- **Registry Code:** `14849503` (Estonian Commercial Register)
 - **Registered Address:** Lasnamäe linnaosa, Sepapaja tn 6, Tallinn, Harju 15551, Estonia
 - **Website:** [https://oudy.works](https://oudy.works)
 - **General Inquiries:** [business@oudy.works](mailto:business@oudy.works)
@@ -17,6 +18,7 @@ This repository is the single source of truth for company-wide legal and privacy
 - [Terms of Service](./terms-of-service.md)
 - [Cookie Policy](./cookie-policy.md)
 - [Data Deletion Policy](./data-deletion.md)
+- [Data Processing Agreement (DPA)](./dpa.md)
 
 ## Product-Specific Legal Repositories
 
